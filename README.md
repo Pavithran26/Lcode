@@ -1,37 +1,51 @@
 # Lcode - LeetCode Daily Solutions
 
-A personal repository for storing solutions to LeetCode (Lcode) coding challenges, solved on a daily basis. This repository serves as a record of algorithmic progress and a reference for various problem-solving techniques.
+A personal repository for storing LeetCode coding challenge solutions and tracking problem-solving progress.
 
-## 🚀 Overview
+Solutions are primarily maintained in **Java** and **Python**, with daily write-ups organized by year and month.
 
-The solutions in this repository are primarily implemented in **Java** and **Python**, covering a wide range of topics including dynamic programming, graph theory, data structures, and more.
+## Repository Structure
 
-## 📁 Repository Structure
+```text
+Lcode/
+├── 2025-Files/           # 2025 solutions archive
+├── 2026/
+│   ├── APRIL/
+│   ├── MAY/
+│   ├── JUNE/
+│   ├── JULY/
+│   ├── AUGUST/
+│   ├── SEPTEMBER/
+│   ├── OCTOBER/
+│   └── DECEMBER/
+├── 2027/
+│   └── JANUARY/
+├── .github/workflows/    # GitHub Actions automation
+├── Common/               # Shared resources
+├── SQL/                  # SQL challenge solutions
+├── all/                  # Automatically synced accepted submissions
+└── README.md
+```
 
-The project is organized chronologically to track daily progress:
+## Daily Solution Naming
 
-- **`2025-Files/`**: Contains an extensive archive of solutions from the year 2025 (over 180 solutions).
-- **`April26/`**: Current active directory for solutions solved in April 2026.
-- **Root Directory**: Contains project configuration and a historical log of solutions.
+Daily problem write-ups are stored inside the matching year and month folder.
 
-### Naming Convention
+- **Path:** `YEAR/MONTH/DD-MM-YYYY.md`
+- **Example:** `2027/JANUARY/01-01-2027.md`
 
-Files are named based on the date the problem was solved:
-- Format: `DD_MM_YYYY` or `DD-MM-YYYY`
-- Example: `01_05_2025` (May 1st, 2025) or `03-04-2026.txt`
+Each daily write-up can include the problem statement, approach, Java and Python solutions, complexity analysis, examples, and key learning points.
 
-## 🛠️ Languages Used
+## Languages and Topics
 
-- **Java**: used for most of the 2025 solutions.
-- **Python**: used for recent 2026 solutions.
+- **Languages:** Java, Python, SQL, and other languages used for individual challenges.
+- **Topics:** Data structures, algorithms, dynamic programming, graph theory, databases, and more.
 
-## 📈 Statistics
+## Automated Submissions
 
-- **Total Solutions**: 185+
-- **Primary Languages**: Java, Python
-- **Active Since**: May 2025
+The `all/` directory stores accepted LeetCode submissions synced by the repository's GitHub Actions workflow. Daily explanatory write-ups remain organized under the year/month folders.
 
-## 🔗 Connect with Me
+## Connect
 
 <div align="left">
   <a href="https://leetcode.com/u/pavithran7284/">
